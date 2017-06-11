@@ -1,1 +1,1 @@
-Please see code of EPSDemo for example.
+Please see code of <a href="https://github.com/Mirkes/JavaEPSGraphics/wiki/EPSDemo">EPSDemo</a> for example.
