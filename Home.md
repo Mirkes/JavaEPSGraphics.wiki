@@ -26,11 +26,13 @@ If you use the command which located not in the end of string you must call setC
 There are two mode to work with fonts in this class:
 1. Standard mode is using Java defined Postscript names of fonts. The real
 existence of fonts on computer where file will be used in this case is the
-problem of user. This mode can be set by using <code>encapsulateFonts(false)</code>. See ????
+problem of user. This mode can be set by using <code>encapsulateFonts(false)</code>. See real size <a href="https://github.com/Mirkes/JavaEPSGraphics/wiki/Example">Example</a>
+
 2. Encapsulate font to EPS file. This mode can be set by using
  <code>encapsulateFonts(true)</code>. In this mode all used fonts
  are inserted to EPS file and this file can be used without any
-  problem but size of file in this case will be greater. See ????
+  problem but size of file in this case will be greater. See real size <a href="https://github.com/Mirkes/JavaEPSGraphics/wiki/Example">Example</a>
+
 
  Since the PS does not work with transparency I exclude composite. But I like to use Alpha to change colors. For this purpose I proceed alpha composition of new color with background color in setColor method. To implement full transparency algorithm we must create the png (bmp, gif, etc.) image and then convert it to EPS. The result of such work will
 not be a pure EPS file and converters of png, jpeg and bmp to EPS exist.
