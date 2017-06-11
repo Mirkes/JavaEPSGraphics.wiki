@@ -13,7 +13,7 @@ To save component comp (any descender of class Component) it is necessary to add
 
 Methods of creation and closing of MyEPSGraphics create, write and close file (or other writer). These methods can throw IOExeption.
 
-Debug information is addressed to developer who want to improve package. To use debug information is necessary to switch on boolean field inDebug in EPSStorage. To do this method setDebug(boolean debug) is added. In example above it is enough to add <code>mg.setDebug(true);</code> See example in ???
+Debug information is addressed to developer who want to improve package. To use debug information is necessary to switch on boolean field inDebug in EPSStorage. To do this method setDebug(boolean debug) is added. In example above it is enough to add <code>mg.setDebug(true);</code> See real size <a href="https://github.com/Mirkes/JavaEPSGraphics/wiki/Example">Example</a>
 
 Usage of short spelling PS commands now is not optional. The usage of such trick help to obtain shorter files. Since list of shortage command includes in file I decide use abbreviated and redefined commands permanently. The real list of short command is described in EPSStorage. To correct usage of short command each added to storage string analysed by following rule:
 
