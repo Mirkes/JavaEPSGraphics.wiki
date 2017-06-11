@@ -7,7 +7,7 @@ You can see PNG output of EPSDemo in the first figure below and EPS output in th
 
 Four EPS files were formed for this figure:
 
- 3,115 bytes "Deb off font off.eps" <a href="https://github.com/Mirkes/JavaEPSGraphics/wiki/Figures/DebOffFontOff.eps">EPSDemo</a> without debug and fonts
+ 3,115 bytes " <a href="https://github.com/Mirkes/JavaEPSGraphics/blob/master/Figures/DebOffFontOff.eps">EPSDemo</a> without debug and fonts
 
 15,407 bytes "Deb off font on.eps" without debug but with fonts
 
